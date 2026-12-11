@@ -24,6 +24,17 @@ export function sanitizeHexColor(val, fallback) {
 
 export const FUR_PRESETS = [
   {
+    name: 'Ciber Neon',
+    baseColor: '#1e1b4b',
+    tipColor: '#f472b6',
+    furLength: 0.36,
+    furDensity: 0.88,
+    roughness: 0.35,
+    specular: 0.75,
+    clumping: 0.40,
+    curliness: 0.30
+  },
+  {
     name: 'Sakura Mochi',
     baseColor: '#5e2bff',
     tipColor: '#ff9ec7',
