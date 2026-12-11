@@ -121,14 +121,14 @@ function sculptBlobPosition(u, v, w) {
   }
 
   // 2. Perky sculptural ears on top-left and top-right
-  const leftEarDir = normalize3(-0.46, 0.86, 0.06);
-  const rightEarDir = normalize3(0.46, 0.86, 0.06);
+  const leftEarDir = normalize3(-0.56, 0.81, 0.14);
+  const rightEarDir = normalize3(0.56, 0.81, 0.14);
   const dotLEar = Math.max(0.0, u * leftEarDir[0] + v * leftEarDir[1] + w * leftEarDir[2]);
   const dotREar = Math.max(0.0, u * rightEarDir[0] + v * rightEarDir[1] + w * rightEarDir[2]);
-  const earProfile = Math.pow(Math.max(dotLEar, dotREar), 14.0) * 0.44;
-  x += u * earProfile * 0.75;
-  y += v * earProfile * 1.15;
-  z += w * earProfile * 0.55;
+  const earProfile = Math.pow(Math.max(dotLEar, dotREar), 24.0) * 0.65;
+  x += u * earProfile * 0.42;
+  y += v * earProfile * 1.45;
+  z += w * earProfile * 0.32;
 
   // 3. Cute stubby side nubbins (little arms)
   const leftArmDir = normalize3(-0.94, -0.08, 0.28);
@@ -249,7 +249,7 @@ export function createBlobCreature() {
   });
 
   const irisMaterial = new THREE.MeshBasicMaterial({
-    color: new THREE.Color('#3d285c')
+    color: new THREE.Color('#1c102e')
   });
 
   const highlightMat = new THREE.MeshBasicMaterial({
